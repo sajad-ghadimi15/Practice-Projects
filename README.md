@@ -4,9 +4,11 @@
 
 ### `PYTHON.exe` — Learning by Building
 
-![Python](https://img.shields.io/badge/Python-3.x-000000?style=for-the-badge&logo=python&logoColor=white&labelColor=8B0000)
-![Status](https://img.shields.io/badge/STATUS-IN_PROGRESS-000000?style=for-the-badge&labelColor=8B0000)
-![Focus](https://img.shields.io/badge/FOCUS-PRACTICE-000000?style=for-the-badge&labelColor=8B0000)
+![Top Language](https://img.shields.io/github/languages/top/sajad-ghadimi15/Practice-Projects?style=for-the-badge&color=8B0000&labelColor=000000)
+![Stars](https://img.shields.io/github/stars/sajad-ghadimi15/Practice-Projects?style=for-the-badge&color=8B0000&labelColor=000000)
+![Forks](https://img.shields.io/github/forks/sajad-ghadimi15/Practice-Projects?style=for-the-badge&color=8B0000&labelColor=000000)
+![Last Commit](https://img.shields.io/github/last-commit/sajad-ghadimi15/Practice-Projects?style=for-the-badge&color=8B0000&labelColor=000000)
+![Open Issues](https://img.shields.io/github/issues/sajad-ghadimi15/Practice-Projects?style=for-the-badge&color=8B0000&labelColor=000000)
 
 **Learn. Practice. Experiment. Repeat.**
 
@@ -35,7 +37,19 @@ The goal is simple: turn each new concept into working code and improve through 
 
 New exercises and topics will be added as I continue learning.
 
-## 03 / CURRENT FOCUS
+## 03 / LIVE GITHUB STATS
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sajad-ghadimi15&show_icons=true&hide_border=true&bg_color=000000&title_color=FF3333&icon_color=FF3333&text_color=FFFFFF)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=compact&hide_border=true&bg_color=000000&title_color=FF3333&text_color=FFFFFF)
+
+</div>
+
+*Repository badges and GitHub stats are generated dynamically and refresh automatically. No manual number updates are needed.*
+
+## 04 / CURRENT FOCUS
 
 - Python fundamentals
 - Variables and strings
@@ -44,7 +58,7 @@ New exercises and topics will be added as I continue learning.
 - Loops and loop control
 - Problem-solving through small exercises
 
-## 04 / WORKFLOW
+## 05 / WORKFLOW
 
 ```text
 LEARN A CONCEPT
@@ -62,7 +76,7 @@ SAVE THE PRACTICE
 MOVE TO THE NEXT TOPIC
 ```
 
-## 05 / MISSION
+## 06 / MISSION
 
 I'm not trying to rush through programming. I'm building a foundation one concept at a time, keeping my code, learning from mistakes, and getting better with every practice session.
 
