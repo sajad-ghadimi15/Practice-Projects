@@ -1,36 +1,75 @@
-# 🐍 Python Practice Projects
+<div align="center">
 
-> Learning Python one project at a time.
+# 🔴 PRACTICE PROJECTS
 
-I work on small projects every day for learning and review, and I add them to this repository.
+### `PYTHON.exe` — Learning by Building
 
-## 🎯 About This Repository
+![Python](https://img.shields.io/badge/Python-3.x-000000?style=for-the-badge&logo=python&logoColor=white&labelColor=8B0000)
+![Status](https://img.shields.io/badge/STATUS-IN_PROGRESS-000000?style=for-the-badge&labelColor=8B0000)
+![Focus](https://img.shields.io/badge/FOCUS-PRACTICE-000000?style=for-the-badge&labelColor=8B0000)
 
-This is my personal space for practicing Python, experimenting with new concepts, and tracking my progress as I learn programming.
+**Learn. Practice. Experiment. Repeat.**
 
-## 📚 What I'm Learning
-
-- Python fundamentals
-- Variables and data types
-- Strings
-- Conditional statements
-- Problem-solving
-
-More topics will be added as I progress.
-
-## 🛠️ My Approach
-
-1. Learn a new Python concept.
-2. Practice it with small exercises.
-3. Build a mini-project using what I learned.
-4. Add the project to this repository.
-
-## 📈 Progress
-
-This repository is a work in progress. The projects may start simple, but each one represents something new I've learned.
-
-**Small steps. Consistent practice. Continuous improvement.**
+</div>
 
 ---
 
-Made with 🐍 by **Sajad**.
+## 01 / ABOUT
+
+This repository is my personal Python practice space. I use it to save exercises, experiment with concepts, and track what I learn as I move forward in programming.
+
+The goal is simple: turn each new concept into working code and improve through consistent practice.
+
+## 02 / PROJECTS
+
+| # | Topic | File |
+|---|---|---|
+| 01 | Variables | [1-Variable-Practice.py](1-Variable-Practice.py) |
+| 02 | Strings | [2-String-Practice.py](2-String-Practice.py) |
+| 03 | Lists | [3-List-practice.py](3-List-practice.py) |
+| 04 | While loops | [4-while-practice.py](4-while-practice.py) |
+| 05 | If statements | [5-if-practice.py](5-if-practice.py) |
+| 06 | For loops | [6-for-practice.py](6-for-practice.py) |
+| 07 | Range | [7-range-practice.py](7-range-practice.py) |
+| 08 | Pass, continue & break | [8-pass, continue, break - practice.py](8-pass%20,%20continue,%20break%20-%20practice.py) |
+
+New exercises and topics will be added as I continue learning.
+
+## 03 / CURRENT FOCUS
+
+- Python fundamentals
+- Variables and strings
+- Lists
+- Conditional statements
+- Loops and loop control
+- Problem-solving through small exercises
+
+## 04 / WORKFLOW
+
+```text
+LEARN A CONCEPT
+      |
+      v
+WRITE CODE
+      |
+      v
+TEST & EXPERIMENT
+      |
+      v
+SAVE THE PRACTICE
+      |
+      v
+MOVE TO THE NEXT TOPIC
+```
+
+## 05 / MISSION
+
+I'm not trying to rush through programming. I'm building a foundation one concept at a time, keeping my code, learning from mistakes, and getting better with every practice session.
+
+<div align="center">
+
+### SMALL STEPS. REAL PROGRESS.
+
+**Made by Sajad** · [GitHub Profile](https://github.com/sajad-ghadimi15)
+
+</div>
