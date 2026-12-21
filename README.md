@@ -53,7 +53,7 @@ The table below is generated from the Python files in this repository. When a ne
 | [5-if-practice.py](5-if-practice.py) | Conditional statements |
 | [6-for-practice.py](6-for-practice.py) | For loops |
 | [7-range-practice.py](7-range-practice.py) | The range() function |
-| [8-pass%20,%20continue%20,%20break%20-%20practice.py](8-pass%20,%20continue%20,%20break%20-%20practice.py) | Loop control statements |
+| [8-pass , continue , break - practice.py](8-pass%20%2C%20continue%20%2C%20break%20-%20practice.py) | Loop control statements |
 | [9-function-practice.py](9-function-practice.py) | Functions |
 | [10-list-methods.py](10-list-methods.py) | Built-in list methods |
 | [11-tuple-practice.py](11-tuple-practice.py) | Tuples |
