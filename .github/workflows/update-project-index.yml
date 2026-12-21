@@ -1,0 +1,82 @@
+name: Update Python Project Index
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "**.py"
+      - ".github/workflows/update-project-index.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Generate project index
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from urllib.parse import quote
+
+          readme_path = Path("README.md")
+          readme = readme_path.read_text(encoding="utf-8")
+
+          descriptions = {
+              "1-Variable-Practice.py": "Variables and basic values",
+              "2-String-Practice.py": "Strings and text operations",
+              "3-List-practice.py": "Lists",
+              "4-while-practice.py": "While loops",
+              "5-if-practice.py": "Conditional statements",
+              "6-for-practice.py": "For loops",
+              "7-range-practice.py": "The range() function",
+              "8-pass , continue , break - practice.py": "Loop control statements",
+              "9-function-practice.py": "Functions",
+              "10-list-methods.py": "Built-in list methods",
+              "11-tuple-practice.py": "Tuples",
+          }
+
+          files = sorted(
+              (p for p in Path(".").glob("*.py") if p.is_file()),
+              key=lambda p: (
+                  int(p.name.split("-", 1)[0]) if p.name.split("-", 1)[0].isdigit() else 9999,
+                  p.name.lower(),
+              ),
+          )
+
+          rows = ["| FILE | TOPIC |", "|:--|:--|"]
+          for path in files:
+              name = path.name
+              link = quote(name, safe="-_.()")
+              topic = descriptions.get(name, "New Python practice exercise")
+              rows.append(f"| [{name}]({link}) | {topic} |")
+
+          start = "<!-- PROJECT-INDEX:START -->"
+          end = "<!-- PROJECT-INDEX:END -->"
+          if start not in readme or end not in readme:
+              raise SystemExit("Project index markers were not found in README.md")
+
+          before, remainder = readme.split(start, 1)
+          _, after = remainder.split(end, 1)
+          updated = before + start + "\n" + "\n".join(rows) + "\n" + end + after
+          readme_path.write_text(updated, encoding="utf-8")
+          PY
+
+      - name: Commit updated index
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Project index is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs: update Python project index"
+          git push
