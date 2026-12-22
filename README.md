@@ -46,21 +46,6 @@ The table below is generated from the Python files in this repository. When a ne
 <!-- PROJECT-INDEX:START -->
 | FILE | TOPIC |
 |:--|:--|
-| [1-Variable-Practice.py](1-Variable-Practice.py) | Variables and basic values |
-| [2-String-Practice.py](2-String-Practice.py) | Strings and text operations |
-| [3-List-practice.py](3-List-practice.py) | Lists |
-| [4-while-practice.py](4-while-practice.py) | While loops |
-| [5-if-practice.py](5-if-practice.py) | Conditional statements |
-| [6-for-practice.py](6-for-practice.py) | For loops |
-| [7-range-practice.py](7-range-practice.py) | The range() function |
-| [8-pass , continue , break - practice.py](8-pass%20%2C%20continue%20%2C%20break%20-%20practice.py) | Loop control statements |
-| [9-function-practice.py](9-function-practice.py) | Functions |
-| [10-list-methods.py](10-list-methods.py) | Built-in list methods |
-| [11-tuple-practice.py](11-tuple-practice.py) | Tuples |
-| [12-set-practice.py](12-set-practice.py) | New Python practice exercise |
-| [13-Dictionary-practice.py](13-Dictionary-practice.py) | New Python practice exercise |
-| [14-ModuleModule-practice.py](14-ModuleModule-practice.py) | New Python practice exercise |
-| [15-fstring-practice.py](15-fstring-practice.py) | New Python practice exercise |
 <!-- PROJECT-INDEX:END -->
 
 ## HOW I WORK
