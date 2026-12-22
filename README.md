@@ -59,6 +59,7 @@ The table below is generated from the Python files in this repository. When a ne
 | [11-tuple-practice.py](11-tuple-practice.py) | Tuples |
 | [12-set-practice.py](12-set-practice.py) | New Python practice exercise |
 | [13-Dictionary-practice.py](13-Dictionary-practice.py) | New Python practice exercise |
+| [14-ModuleModule-practice.py](14-ModuleModule-practice.py) | New Python practice exercise |
 <!-- PROJECT-INDEX:END -->
 
 ## HOW I WORK
